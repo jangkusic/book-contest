@@ -11,8 +11,8 @@
 </script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>독후감·글쓰기 공모전 모아보기</title>
-<meta name="description" content="전국 독후감·독서감상문 공모전을 한곳에. 지금 접수 중인 것과 곧 열릴 것을 대상별로 찾아보세요.">
+<title>독후감·글쓰기 공모전, 서평단 모아보기</title>
+<meta name="description" content="전국 독후감·글쓰기 공모전과 지금 모집 중인 서평단을 한곳에. 접수 중인 것과 곧 열릴 것을 대상별로 찾아보세요.">
 <meta property="og:title" content="독후감 공모전 모아보기">
 <meta property="og:description" content="전국 독후감·독서감상문 공모전을 한곳에. 지금 접수 중인 것과 곧 열릴 것을 대상별로.">
 <meta property="og:type" content="website">
@@ -44,6 +44,13 @@ header h1 { font-size: 26px; margin: 0 0 6px; letter-spacing: -.02em; }
 header p { margin: 0; color: var(--muted); font-size: 14px; }
 .upd { font-size: 12px; color: var(--muted); margin-top: 6px; }
 
+.tabs { display: flex; gap: 4px; margin-top: 22px; border-bottom: 1px solid var(--line); }
+.tab { border: 0; border-bottom: 3px solid transparent; background: none; color: var(--muted); font: inherit; font-size: 16px;
+  font-weight: 700; padding: 8px 12px 9px; margin-bottom: -1px; cursor: pointer; }
+.tab[aria-selected="true"] { color: var(--accent); border-bottom-color: var(--accent); }
+.tab .n { font-size: 13px; font-weight: 500; }
+.tab:focus-visible, .chip:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+[hidden] { display: none !important; }
 .tag.kind { font-weight: 600; }
 .filters { margin: 24px 0 8px; display: flex; flex-direction: column; gap: 10px;
   background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; }
@@ -91,10 +98,16 @@ footer a { color: var(--accent); }
 <div class="wrap">
   <header>
     <h1>독후감·글쓰기 공모전 모아보기</h1>
-    <p>전국 독후감 공모전과 신춘문예·수필·칼럼 같은 글쓰기 공모전을 한곳에 모았어요. 지금 낼 수 있는 것과 곧 열릴 것을 대상별로 찾아보세요.</p>
+    <p>전국 독후감 공모전과 신춘문예·수필·칼럼 같은 글쓰기 공모전, 책을 받고 서평을 쓰는 서평단 모집을 한곳에 모았어요.</p>
     <div class="upd" id="upd"></div>
   </header>
 
+  <div class="tabs" role="tablist" aria-label="보고 싶은 목록">
+    <button class="tab" type="button" role="tab" id="tabContest" aria-controls="viewContest" aria-selected="true">공모전 <span class="n" id="tContest"></span></button>
+    <button class="tab" type="button" role="tab" id="tabReview" aria-controls="viewReview" aria-selected="false">서평단 <span class="n" id="tReview"></span></button>
+  </div>
+
+  <div id="viewContest" role="tabpanel" aria-labelledby="tabContest">
   <div class="filters">
     <div class="frow"><span>종류</span><div class="frow" id="fKind"></div></div>
     <div class="frow"><span>대상</span><div class="frow" id="fTarget"></div></div>
@@ -110,14 +123,27 @@ footer a { color: var(--accent); }
   <h2>곧 열림 <span class="n" id="nSoon"></span></h2>
   <p class="sub">대부분 매년 비슷한 때 열려요. 올해 마감된 공모전은 작년 일정을 기준으로 다음 접수 시기를 어림했어요.</p>
   <div id="soon"></div>
+  </div>
+
+  <div id="viewReview" role="tabpanel" aria-labelledby="tabReview" hidden>
+    <div class="filters">
+      <div class="frow"><span>검색</span><input type="search" id="rq" aria-label="서평단 검색" placeholder="책 제목, 지은이, 출판사"></div>
+      <div class="frow"><span>수험서</span><button class="chip" type="button" id="rExam" aria-pressed="false"></button></div>
+    </div>
+    <h2>모집 중인 서평단 <span class="n" id="nReview"></span></h2>
+    <p class="sub">뽑히면 책을 무료로 받고 서평을 써요. 마감이 가까운 순서이고, 마감되면 목록에서 사라져요.</p>
+    <div class="grid" id="reviews"></div>
+    <p class="sub" style="margin-top:14px">예스24 서평단은 모집 글에 댓글을 남기면 신청돼요. 책은 예스24 회원정보에 적힌 주소로 오니 신청 전에 주소를 확인하세요. <span id="rUpd"></span></p>
+  </div>
 
   <footer>
-    정보는 각 주최 측 공고를 바탕으로 정리했지만 바뀔 수 있어요. 응모 전에 꼭 <b>원문 공고</b>를 확인하세요.<br>
-    빠진 공모전이나 틀린 정보가 있으면 <a href="https://github.com/jangkusic/book-contest/issues" target="_blank" rel="noopener">여기로 알려주세요</a>.
+    정보는 각 주최 측 공고와 모집 글을 바탕으로 정리했지만 바뀔 수 있어요. 신청 전에 꼭 <b>원문</b>을 확인하세요.<br>
+    빠진 공모전·서평단이나 틀린 정보가 있으면 <a href="https://github.com/jangkusic/book-contest/issues" target="_blank" rel="noopener">여기로 알려주세요</a>.
   </footer>
 </div>
 
 <script src="data.js"></script>
+<script src="reviews.js"></script>
 <script>
 (function () {
   var DAY = 86400000;
@@ -223,6 +249,65 @@ footer a { color: var(--accent); }
     document.getElementById("soon").innerHTML = html || '<div class="empty">조건에 맞는 공모전이 없어요.</div>';
   }
   render();
+  document.getElementById("tContest").textContent = items.filter(function (i) { return i.status === "open"; }).length;
+
+  // ---- 서평단 ----
+  var reviews = (window.REVIEWS || []).filter(function (r) { return d(r.end) >= today; })
+    .sort(function (a, b) { return d(a.end) - d(b.end); });
+  var exams = reviews.filter(function (r) { return r.exam; }).length;
+  var showExam = false, rq = "";
+  document.getElementById("tReview").textContent = reviews.length - exams;
+  if (window.REVIEWS_UPDATED) document.getElementById("rUpd").textContent = "마지막 확인 " + window.REVIEWS_UPDATED.replace(/-/g, ".") + ".";
+
+  function reviewCard(r) {
+    var left = Math.round((d(r.end) - today) / DAY);
+    return '<article class="card">' +
+      '<div class="top"><h3>' + esc(r.title) + '</h3><span class="badge ' + (left <= 1 ? "urgent" : "open") + '">' + (left === 0 ? "오늘 마감" : "D-" + left) + "</span></div>" +
+      '<div class="org">' + esc([r.author, r.publisher].filter(Boolean).join(" · ")) + "</div>" +
+      '<div class="tags"><span class="tag kind">' + esc(r.source) + "</span>" + (r.exam ? '<span class="tag">수험서·문제집</span>' : "") + "</div>" +
+      "<dl>" + (r.people ? "<dt>인원</dt><dd>" + esc(r.people) + "명</dd>" : "") +
+      "<dt>신청</dt><dd>" + (r.start ? md(d(r.start)) + " ~ " : "~ ") + md(d(r.end)) + "</dd>" +
+      (r.announce ? "<dt>발표</dt><dd>" + md(d(r.announce)) + "</dd>" : "") + "</dl>" +
+      '<a href="' + esc(r.url) + '" target="_blank" rel="noopener">모집 글에서 신청하기 →</a></article>';
+  }
+  function renderReviews() {
+    var q = rq.toLowerCase();
+    var list = reviews.filter(function (r) {
+      return (showExam || !r.exam) && (!q || [r.title, r.author, r.publisher].join(" ").toLowerCase().indexOf(q) >= 0);
+    });
+    document.getElementById("nReview").textContent = list.length + "건";
+    var b = document.getElementById("rExam");
+    b.setAttribute("aria-pressed", showExam);
+    b.textContent = showExam ? "수험서·문제집 숨기기" : "수험서·문제집 " + exams + "건도 보기";
+    b.parentNode.hidden = !exams;
+    document.getElementById("reviews").innerHTML = list.length ? list.map(reviewCard).join("")
+      : '<div class="empty" style="grid-column:1/-1">' + (q ? "찾는 책의 서평단이 없어요." : "지금 모집 중인 서평단이 없어요. 새 모집이 나오면 여기에 올라와요.") + "</div>";
+  }
+  document.getElementById("rExam").onclick = function () { showExam = !showExam; renderReviews(); };
+  document.getElementById("rq").oninput = function () { rq = this.value.trim(); renderReviews(); };
+  renderReviews();
+
+  // ---- 공모전 / 서평단 바꿔 보기 (주소 끝이 #review 면 서평단부터) ----
+  var tabs = [["tabContest", "viewContest", ""], ["tabReview", "viewReview", "#review"]];
+  function show(i) {
+    tabs.forEach(function (t, k) {
+      var el = document.getElementById(t[0]);
+      el.setAttribute("aria-selected", k === i);
+      el.tabIndex = k === i ? 0 : -1;
+      document.getElementById(t[1]).hidden = k !== i;
+    });
+  }
+  function fromHash() { show(location.hash === "#review" ? 1 : 0); }
+  tabs.forEach(function (t, i) {
+    var el = document.getElementById(t[0]);
+    el.onclick = function () { history.replaceState(null, "", location.pathname + location.search + t[2]); show(i); };
+    el.onkeydown = function (ev) {
+      if (ev.key !== "ArrowLeft" && ev.key !== "ArrowRight") return;
+      var o = document.getElementById(tabs[1 - i][0]); o.click(); o.focus();
+    };
+  });
+  window.onhashchange = fromHash;
+  fromHash();
 })();
 </script>
 </body>
