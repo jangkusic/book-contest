@@ -50,6 +50,11 @@ header p { margin: 0; color: var(--muted); font-size: 14px; }
 .tab[aria-selected="true"] { color: var(--accent); border-bottom-color: var(--accent); }
 .tab .n { font-size: 13px; font-weight: 500; }
 .tab:focus-visible, .chip:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.sites { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.sites a { display: block; padding: 8px 14px; border: 1px solid var(--line); border-radius: 10px; background: var(--card);
+  color: var(--accent); font-size: 14px; font-weight: 600; text-decoration: none; }
+.sites a:hover { border-color: var(--accent); }
+.sites a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 [hidden] { display: none !important; }
 .tag.kind { font-weight: 600; }
 .filters { margin: 24px 0 8px; display: flex; flex-direction: column; gap: 10px;
@@ -126,6 +131,17 @@ footer a { color: var(--accent); }
   </div>
 
   <div id="viewReview" role="tabpanel" aria-labelledby="tabReview" hidden>
+    <h2 style="margin-top:24px">서평단 모집하는 곳</h2>
+    <p class="sub">아래 목록에는 예스24 모집만 자동으로 올라와요. 네이버 카페 모집은 눌러서 직접 확인하세요. 카페에 따라 가입이 필요할 수 있어요.</p>
+    <ul class="sites">
+      <li><a href="https://event.yes24.com/reviewerClub" target="_blank" rel="noopener">예스24 리뷰어클럽</a></li>
+      <li><a href="https://cafe.naver.com/f-e/cafes/30785272/menus/72?viewType=L" target="_blank" rel="noopener">VORA(보라)</a></li>
+      <li><a href="https://cafe.naver.com/readbook" target="_blank" rel="noopener">책책책 책을 읽읍시다</a></li>
+      <li><a href="https://cafe.naver.com/booknbeanstalk" target="_blank" rel="noopener">책과 콩나무</a></li>
+      <li><a href="https://cafe.naver.com/f-e/cafes/27745269/menus/179?viewType=I" target="_blank" rel="noopener">컬처블룸</a></li>
+      <li><a href="https://cafe.naver.com/f-e/cafes/11509651/menus/65?viewType=L" target="_blank" rel="noopener">디지털감성 e북카페</a></li>
+      <li><a href="https://cafe.naver.com/f-e/cafes/15099164/menus/48?viewType=L" target="_blank" rel="noopener">리뷰어스클럽</a></li>
+    </ul>
     <div class="filters">
       <div class="frow"><span>검색</span><input type="search" id="rq" aria-label="서평단 검색" placeholder="책 제목, 지은이, 출판사"></div>
       <div class="frow"><span>수험서</span><button class="chip" type="button" id="rExam" aria-pressed="false"></button></div>
