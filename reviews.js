@@ -7,7 +7,7 @@
  *  start·end 신청 기간 (YYYY-MM-DD) / announce 발표일 / exam 수험서·문제집이면 true
  *  url 신청하는 글 / source 모집하는 곳
  */
-window.REVIEWS_UPDATED = "2026-12-17";
+window.REVIEWS_UPDATED = "2026-12-18";
 window.REVIEWS = [
   {"title": "2027 AI 비즈니스 활용능력 AIBT 초단기완성 1급(+전 과목 무료동영상)", "author": "김승진, 손정수", "publisher": "예문에듀", "people": 5, "announce": "2026-12-24", "start": "2026-12-14", "end": "2026-12-18", "exam": true, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22614425", "source": "예스24"},
   {"title": "2027 AI 비즈니스 활용능력 AIBT 초단기완성 2급(+전 과목 무료동영상)", "author": "김승진, 손정수", "publisher": "예문에듀", "people": 5, "announce": "2026-12-24", "start": "2026-12-14", "end": "2026-12-18", "exam": true, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22614427", "source": "예스24"},
@@ -37,5 +37,11 @@ window.REVIEWS = [
   {"title": "로빈슨 크루소", "author": "대니얼 디포 원저", "publisher": "퍼플온", "people": 20, "announce": "2026-12-24", "start": "2026-12-17", "end": "2026-12-21", "exam": false, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22622075", "source": "예스24"},
   {"title": "민초 남매의 킁킁 냄새 과학", "author": "정윤선 글/우지현 그림", "publisher": "사과잼롱롱", "people": 20, "announce": "2026-12-24", "start": "2026-12-17", "end": "2026-12-21", "exam": false, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22622079", "source": "예스24"},
   {"title": "부의 3단계", "author": "김병권", "publisher": "진서원", "people": 5, "announce": "2026-12-24", "start": "2026-12-17", "end": "2026-12-21", "exam": false, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22622073", "source": "예스24"},
-  {"title": "쥬얼스타 캐치! 티니핑 마음이 설레는 동화 1 : 개막! 이모션 페스티벌", "author": "SAMG 원저/아이휴먼 편집부 편", "publisher": "아이휴먼", "people": 20, "announce": "2026-12-24", "start": "2026-12-17", "end": "2026-12-21", "exam": false, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22622081", "source": "예스24"}
+  {"title": "쥬얼스타 캐치! 티니핑 마음이 설레는 동화 1 : 개막! 이모션 페스티벌", "author": "SAMG 원저/아이휴먼 편집부 편", "publisher": "아이휴먼", "people": 20, "announce": "2026-12-24", "start": "2026-12-17", "end": "2026-12-21", "exam": false, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22622081", "source": "예스24"},
+  {"title": "밥 먹듯이 매일매일 독서와 작문 (2027년)", "author": "이운영", "publisher": "꿈을담는틀", "people": 5, "announce": "2026-12-24", "start": "2026-12-18", "end": "2026-12-22", "exam": false, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22624867", "source": "예스24"},
+  {"title": "밥 먹듯이 매일매일 문학 (2027년)", "author": "이운영", "publisher": "꿈을담는틀", "people": 5, "announce": "2026-12-24", "start": "2026-12-18", "end": "2026-12-22", "exam": false, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22624874", "source": "예스24"},
+  {"title": "밥 먹듯이 매일매일 화법과 언어 (2027년)", "author": "이운영", "publisher": "꿈을담는틀", "people": 5, "announce": "2026-12-24", "start": "2026-12-18", "end": "2026-12-22", "exam": false, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22624870", "source": "예스24"},
+  {"title": "어떤 문장은 끝까지 남았다", "author": "김지은", "publisher": "디멘시아북스", "people": 10, "announce": "2026-12-24", "start": "2026-12-18", "end": "2026-12-22", "exam": false, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22624866", "source": "예스24"},
+  {"title": "완전 휴식", "author": "스즈키 아사코 저/문혜원 역", "publisher": "비타북스(VITABOOKS)", "people": 10, "announce": "2026-12-24", "start": "2026-12-18", "end": "2026-12-22", "exam": false, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22624875", "source": "예스24"},
+  {"title": "지금의 나로 시작하는 MVM의 시간", "author": "이희철", "publisher": "보민출판사", "people": 10, "announce": "2026-12-24", "start": "2026-12-18", "end": "2026-12-22", "exam": false, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22624880", "source": "예스24"}
 ];
