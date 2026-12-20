@@ -7,16 +7,8 @@
  *  start·end 신청 기간 (YYYY-MM-DD) / announce 발표일 / exam 수험서·문제집이면 true
  *  url 신청하는 글 / source 모집하는 곳
  */
-window.REVIEWS_UPDATED = "2026-12-19";
+window.REVIEWS_UPDATED = "2026-12-20";
 window.REVIEWS = [
-  {"title": "2027 go來 공조냉동기계기사 필기+전 과목 무료동영상", "author": "양경엽", "publisher": "예문사", "people": 5, "announce": "2026-12-24", "start": "2026-12-15", "end": "2026-12-19", "exam": true, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22616871", "source": "예스24"},
-  {"title": "2027 최신판 짧,굵 한국실용글쓰기 7일끝장", "author": "한국실용글쓰기 합격콘텐츠연구소", "publisher": "김영북스", "people": 10, "announce": "2026-12-24", "start": "2026-12-15", "end": "2026-12-19", "exam": true, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22616888", "source": "예스24"},
-  {"title": "37초", "author": "황민, 클로드", "publisher": "리아북스", "people": 5, "announce": "2026-12-24", "start": "2026-12-15", "end": "2026-12-19", "exam": false, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22616855", "source": "예스24"},
-  {"title": "굿바이 마이 유방", "author": "노가흘", "publisher": "고몽조몽", "people": 30, "announce": "2026-12-24", "start": "2026-12-15", "end": "2026-12-19", "exam": false, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22616863", "source": "예스24"},
-  {"title": "정말 좋겠네", "author": "이루리 글/모지애 그림", "publisher": "이루리북스", "people": 20, "announce": "2026-12-24", "start": "2026-12-15", "end": "2026-12-19", "exam": false, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22616886", "source": "예스24"},
-  {"title": "젠스파크가 다 해줌", "author": "이승원", "publisher": "한빛미디어", "people": 5, "announce": "2026-12-24", "start": "2026-12-15", "end": "2026-12-19", "exam": false, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22616869", "source": "예스24"},
-  {"title": "클로드로 일하는 법", "author": "오정민", "publisher": "이지스퍼블리싱", "people": 10, "announce": "2026-12-24", "start": "2026-12-15", "end": "2026-12-19", "exam": false, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22616860", "source": "예스24"},
-  {"title": "퍼스트무버의 오답노트", "author": "백승엽", "publisher": "낫노코북스", "people": 20, "announce": "2026-12-24", "start": "2026-12-15", "end": "2026-12-19", "exam": false, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22616882", "source": "예스24"},
   {"title": "AI는 어디서 돈을 버는가", "author": "이소연", "publisher": "성장출판", "people": 20, "announce": "2026-12-24", "start": "2026-12-16", "end": "2026-12-20", "exam": false, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22619504", "source": "예스24"},
   {"title": "내 손 안에 스도쿠 1", "author": "브레인 로직", "publisher": "수피아", "people": 10, "announce": "2026-12-24", "start": "2026-12-16", "end": "2026-12-20", "exam": false, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22619506", "source": "예스24"},
   {"title": "드로잉", "author": "최미건", "publisher": "나루서가", "people": 15, "announce": "2026-12-24", "start": "2026-12-16", "end": "2026-12-20", "exam": false, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22619505", "source": "예스24"},
