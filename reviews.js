@@ -7,17 +7,8 @@
  *  start·end 신청 기간 (YYYY-MM-DD) / announce 발표일 / exam 수험서·문제집이면 true
  *  url 신청하는 글 / source 모집하는 곳
  */
-window.REVIEWS_UPDATED = "2026-12-22";
+window.REVIEWS_UPDATED = "2026-12-23";
 window.REVIEWS = [
-  {"title": "바다의 새로운 질서, BBNJ 협정", "author": "", "publisher": "", "people": 10, "announce": "2026-12-24", "start": "2026-12-18", "end": "2026-12-22", "exam": false, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22624884", "source": "예스24"},
-  {"title": "밥 먹듯이 매일매일 독서와 작문 (2027년)", "author": "이운영", "publisher": "꿈을담는틀", "people": 5, "announce": "2026-12-24", "start": "2026-12-18", "end": "2026-12-22", "exam": false, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22624867", "source": "예스24"},
-  {"title": "밥 먹듯이 매일매일 문학 (2027년)", "author": "이운영", "publisher": "꿈을담는틀", "people": 5, "announce": "2026-12-24", "start": "2026-12-18", "end": "2026-12-22", "exam": false, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22624874", "source": "예스24"},
-  {"title": "밥 먹듯이 매일매일 화법과 언어 (2027년)", "author": "이운영", "publisher": "꿈을담는틀", "people": 5, "announce": "2026-12-24", "start": "2026-12-18", "end": "2026-12-22", "exam": false, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22624870", "source": "예스24"},
-  {"title": "세상 친절한 경제상식", "author": "토리텔러", "publisher": "미래의창", "people": 20, "announce": "2026-12-24", "start": "2026-12-18", "end": "2026-12-22", "exam": false, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22624864", "source": "예스24"},
-  {"title": "어떤 문장은 끝까지 남았다", "author": "김지은", "publisher": "디멘시아북스", "people": 10, "announce": "2026-12-24", "start": "2026-12-18", "end": "2026-12-22", "exam": false, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22624866", "source": "예스24"},
-  {"title": "완전 휴식", "author": "스즈키 아사코 저/문혜원 역", "publisher": "비타북스(VITABOOKS)", "people": 10, "announce": "2026-12-24", "start": "2026-12-18", "end": "2026-12-22", "exam": false, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22624875", "source": "예스24"},
-  {"title": "지금의 나로 시작하는 MVM의 시간", "author": "이희철", "publisher": "보민출판사", "people": 10, "announce": "2026-12-24", "start": "2026-12-18", "end": "2026-12-22", "exam": false, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22624880", "source": "예스24"},
-  {"title": "천만 년의 비밀, 검은 황금을 찾아서", "author": "", "publisher": "", "people": 10, "announce": "2026-12-24", "start": "2026-12-18", "end": "2026-12-22", "exam": false, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22624886", "source": "예스24"},
   {"title": "2027 원큐패스 조경기능사 실기", "author": "현병희, 이찬호", "publisher": "다락원", "people": 10, "announce": "2026-12-31", "start": "2026-12-21", "end": "2026-12-25", "exam": true, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22632185", "source": "예스24"},
   {"title": "도서관이 준 선물", "author": "케이트 앨버스 글/김영옥 역", "publisher": "불광출판사", "people": 10, "announce": "2026-12-31", "start": "2026-12-21", "end": "2026-12-25", "exam": false, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22632247", "source": "예스24"},
   {"title": "디스 이즈 나고야", "author": "정선주, 호밀씨, 김민정", "publisher": "테라(TERRA)", "people": 10, "announce": "2026-12-31", "start": "2026-12-21", "end": "2026-12-25", "exam": false, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22632200", "source": "예스24"},
@@ -34,5 +25,13 @@ window.REVIEWS = [
   {"title": "숲속 야시장", "author": "강경진 글그림", "publisher": "한솔수북", "people": 10, "announce": "2026-12-31", "start": "2026-12-22", "end": "2026-12-26", "exam": false, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22634919", "source": "예스24"},
   {"title": "융합&통합 초등국어 수능독해 4단계", "author": "꿈틀국어연구소", "publisher": "꿈을담는틀", "people": 5, "announce": "2026-12-31", "start": "2026-12-22", "end": "2026-12-26", "exam": true, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22634895", "source": "예스24"},
   {"title": "융합&통합 초등국어 수능독해 5단계", "author": "꿈틀국어연구소", "publisher": "꿈을담는틀", "people": 5, "announce": "2026-12-31", "start": "2026-12-22", "end": "2026-12-26", "exam": true, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22634912", "source": "예스24"},
-  {"title": "융합&통합 초등국어 수능독해 6단계", "author": "꿈틀국어연구소", "publisher": "꿈을담는틀", "people": 5, "announce": "2026-12-31", "start": "2026-12-22", "end": "2026-12-26", "exam": true, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22634915", "source": "예스24"}
+  {"title": "융합&통합 초등국어 수능독해 6단계", "author": "꿈틀국어연구소", "publisher": "꿈을담는틀", "people": 5, "announce": "2026-12-31", "start": "2026-12-22", "end": "2026-12-26", "exam": true, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22634915", "source": "예스24"},
+  {"title": "세상은 생각보다 수학적이야", "author": "서지원", "publisher": "봄마중", "people": 10, "announce": "2026-12-31", "start": "2026-12-23", "end": "2026-12-27", "exam": false, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22637476", "source": "예스24"},
+  {"title": "수학을 쓰다 : 공통수학1", "author": "정은주", "publisher": "쥬쓰", "people": 5, "announce": "2026-12-31", "start": "2026-12-23", "end": "2026-12-27", "exam": false, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22637469", "source": "예스24"},
+  {"title": "수학을 쓰다 : 공통수학2", "author": "정은주", "publisher": "쥬쓰", "people": 5, "announce": "2026-12-31", "start": "2026-12-23", "end": "2026-12-27", "exam": false, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22637470", "source": "예스24"},
+  {"title": "수학을 쓰다 : 대수", "author": "정은주", "publisher": "쥬쓰", "people": 5, "announce": "2026-12-31", "start": "2026-12-23", "end": "2026-12-27", "exam": false, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22637471", "source": "예스24"},
+  {"title": "수학을 쓰다 : 미적분1", "author": "정은주", "publisher": "쥬쓰", "people": 5, "announce": "2026-12-31", "start": "2026-12-23", "end": "2026-12-27", "exam": false, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22637472", "source": "예스24"},
+  {"title": "수학을 쓰다 : 확률과 통계", "author": "정은주", "publisher": "쥬쓰", "people": 5, "announce": "2026-12-31", "start": "2026-12-23", "end": "2026-12-27", "exam": false, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22637475", "source": "예스24"},
+  {"title": "우리 안에는 여러 세계가 산다", "author": "석경원", "publisher": "봄마중", "people": 10, "announce": "2026-12-31", "start": "2026-12-23", "end": "2026-12-27", "exam": false, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22637479", "source": "예스24"},
+  {"title": "탈탈탈", "author": "", "publisher": "", "people": 20, "announce": "2026-12-31", "start": "2026-12-23", "end": "2026-12-27", "exam": false, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22637483", "source": "예스24"}
 ];
