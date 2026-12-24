@@ -7,7 +7,7 @@
  *  start·end 신청 기간 (YYYY-MM-DD) / announce 발표일 / exam 수험서·문제집이면 true
  *  url 신청하는 글 / source 모집하는 곳
  */
-window.REVIEWS_UPDATED = "2026-12-23";
+window.REVIEWS_UPDATED = "2026-12-24";
 window.REVIEWS = [
   {"title": "2027 원큐패스 조경기능사 실기", "author": "현병희, 이찬호", "publisher": "다락원", "people": 10, "announce": "2026-12-31", "start": "2026-12-21", "end": "2026-12-25", "exam": true, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22632185", "source": "예스24"},
   {"title": "도서관이 준 선물", "author": "케이트 앨버스 글/김영옥 역", "publisher": "불광출판사", "people": 10, "announce": "2026-12-31", "start": "2026-12-21", "end": "2026-12-25", "exam": false, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22632247", "source": "예스24"},
@@ -33,5 +33,16 @@ window.REVIEWS = [
   {"title": "수학을 쓰다 : 미적분1", "author": "정은주", "publisher": "쥬쓰", "people": 5, "announce": "2026-12-31", "start": "2026-12-23", "end": "2026-12-27", "exam": false, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22637472", "source": "예스24"},
   {"title": "수학을 쓰다 : 확률과 통계", "author": "정은주", "publisher": "쥬쓰", "people": 5, "announce": "2026-12-31", "start": "2026-12-23", "end": "2026-12-27", "exam": false, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22637475", "source": "예스24"},
   {"title": "우리 안에는 여러 세계가 산다", "author": "석경원", "publisher": "봄마중", "people": 10, "announce": "2026-12-31", "start": "2026-12-23", "end": "2026-12-27", "exam": false, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22637479", "source": "예스24"},
-  {"title": "탈탈탈", "author": "", "publisher": "", "people": 20, "announce": "2026-12-31", "start": "2026-12-23", "end": "2026-12-27", "exam": false, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22637483", "source": "예스24"}
+  {"title": "탈탈탈", "author": "", "publisher": "", "people": 20, "announce": "2026-12-31", "start": "2026-12-23", "end": "2026-12-27", "exam": false, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22637483", "source": "예스24"},
+  {"title": "AI 전쟁의 스포일러는 역사책에 있다", "author": "박재영", "publisher": "디테일룹", "people": 30, "announce": "2026-12-31", "start": "2026-12-24", "end": "2026-12-28", "exam": false, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22640131", "source": "예스24"},
+  {"title": "내가 쓰는 스케줄표 365", "author": "유가영(유쌤) 글", "publisher": "서사원주니어", "people": 10, "announce": "2027-12-31", "start": "2026-12-24", "end": "2026-12-28", "exam": false, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22637564", "source": "예스24"},
+  {"title": "대답하는 도서관", "author": "박용성", "publisher": "교문사", "people": 20, "announce": "2026-12-31", "start": "2026-12-24", "end": "2026-12-28", "exam": false, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22640084", "source": "예스24"},
+  {"title": "마음을 안는 마음", "author": "정현지", "publisher": "선과여백", "people": 10, "announce": "2026-12-31", "start": "2026-12-24", "end": "2026-12-28", "exam": false, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22640122", "source": "예스24"},
+  {"title": "서랍속 야망을 꺼내라", "author": "은영미", "publisher": "청년정신", "people": 20, "announce": "2026-12-31", "start": "2026-12-24", "end": "2026-12-28", "exam": false, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22640072", "source": "예스24"},
+  {"title": "어머니의 약", "author": "이종훈", "publisher": "인포메드출판", "people": 10, "announce": "2026-12-31", "start": "2026-12-24", "end": "2026-12-28", "exam": false, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22640067", "source": "예스24"},
+  {"title": "연출 국어", "author": "정영택", "publisher": "다이브캐스트", "people": 10, "announce": "2026-12-31", "start": "2026-12-24", "end": "2026-12-28", "exam": false, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22640129", "source": "예스24"},
+  {"title": "영국식 인테리어의 비밀", "author": "이누마 도모코 저/박승희 역", "publisher": "즐거운상상", "people": 5, "announce": "2026-12-31", "start": "2026-12-24", "end": "2026-12-28", "exam": false, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22640126", "source": "예스24"},
+  {"title": "진공 포장", "author": "김영주", "publisher": "책담", "people": 10, "announce": "2027-12-31", "start": "2026-12-24", "end": "2026-12-28", "exam": false, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22637579", "source": "예스24"},
+  {"title": "참 잘했어요! 첫 선 긋기 1. 선, 도형", "author": "자람교육연구소 글", "publisher": "서사원주니어", "people": 10, "announce": "2026-12-31", "start": "2026-12-24", "end": "2026-12-28", "exam": false, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22640048", "source": "예스24"},
+  {"title": "한번 보면 입에 착 붙는 속담", "author": "오현선 글/파프리 그림", "publisher": "서사원주니어", "people": 10, "announce": "2027-12-31", "start": "2026-12-24", "end": "2026-12-28", "exam": false, "url": "https://sarak.yes24.com/blog/reviewers/post-view/22637571", "source": "예스24"}
 ];
